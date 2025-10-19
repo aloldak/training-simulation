@@ -1,0 +1,261 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  overflow: hidden;
+}
+
+.laptop-screen {
+  height: 100vh;
+  width: 100vw;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  padding: 0;
+  box-sizing: border-box;
+  background: #f5f5f5;
+}
+
+.stacked-images {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  width: 850px;
+  max-width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+.checklist-image,
+.laptop-detail {
+  display: block;
+  margin: 0 auto;
+  width: 100%;
+  height: auto;
+}
+
+.laptop-container {
+  position: relative;
+  display: block;
+  margin: 0 auto;
+  cursor: pointer;
+}
+
+/* FRONT VIEW glow */
+.laptop-front-glow {
+  position: absolute;
+  top: 31px;
+  left: 164px;
+  width: 354px;
+  height: auto;
+  opacity: 0;
+  pointer-events: none;
+  z-index: 2;
+  transition: opacity 0.2s ease-in-out;
+}
+
+.laptop-front-hover-zone {
+  position: absolute;
+  top: 12%;
+  left: 24%;
+  width: 35%;
+  height: 50%;
+  z-index: 3;
+  cursor: pointer;
+}
+
+.laptop-front-hover-zone:hover + .laptop-front-glow {
+  opacity: 0.5;
+}
+
+/* BACK VIEW glow */
+.laptop-back-glow {
+  position: absolute;
+  top: 36px;
+  left: 176px;
+  width: 335px;
+  height: auto;
+  opacity: 0;
+  pointer-events: none;
+  z-index: 2;
+  transition: opacity 0.2s ease-in-out;
+}
+
+.laptop-back-hover-zone {
+  position: absolute;
+  top: 10%;
+  left: 21%;
+  width: 38%;
+  height: 48%;
+  z-index: 3;
+  cursor: pointer;
+}
+
+.laptop-back-hover-zone:hover + .laptop-back-glow {
+  opacity: 0.5;
+}
+
+/* Contractor notes hotspot */
+.contractor-notes-hotspot {
+  position: absolute;
+  top: 17.55%;
+  left: 17.71%;
+  width: 7.2%;
+  height: auto;
+  z-index: 4;
+  pointer-events: auto;
+}
+
+.glow-image {
+  width: 100%;
+  height: auto;
+  display: block;
+  opacity: 0;
+  transition: opacity 0.2s ease-in-out;
+  cursor: pointer;
+}
+
+.contractor-notes-hotspot:hover .glow-image {
+  opacity: 1;
+}
+
+.text-overlay-box {
+  position: absolute;
+  bottom: 5%;
+  left: 43.5%;
+  transform: translateX(-50%);
+  width: 400px;
+  height: 100px;
+  text-align: center;
+  font-size: 90%;
+  z-index: 15;
+  pointer-events: none;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: max-content;
+  height: auto;
+  background-color: rgba(0,0,0,0.7);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+  overflow: hidden;
+}
+
+.modal-content {
+  background: white;
+  max-width: 90vw;
+  max-height: 90vh;
+  overflow-y: auto;
+  padding: 20px;
+  border-radius: 8px;
+  box-sizing: border-box;
+  text-align: center;
+}
+
+.modal-content button {
+  margin-top: 20px;
+  padding: 8px 16px;
+  cursor: pointer;
+}
+
+.contractor-notes-image {
+  width: 100%;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+}
+
+/* SERIAL VIEW */
+
+  .laptop-serial-view {
+    position: absolute;
+    top: 1px;
+    left: 103px;
+    width: 475px;
+    height: auto;
+    opacity: 1;
+    z-index: 6;
+
+}
+
+/* SERIAL VIEW */
+.laptop-serial-view {
+  position: absolute;
+  top: 1px;
+  left: 103px;
+  width: 475px;
+  height: auto;
+  opacity: 1;
+  z-index: 6;
+}
+
+/* BARCODE hover */
+.barcode-glow {
+  position: absolute;
+    top: 13px;
+    left: 583px;
+    width: 252px;
+    height: 104px;
+    opacity: 0;
+    pointer-events: none;
+    z-index: 7;
+    transition: opacity 0.2s ease-in-out;
+}
+
+.barcode-hover-zone {
+  position: absolute;
+   top: 13px;
+    left: 583px;
+    width: 252px;
+    height: 104px;
+  z-index: 8;
+  cursor: pointer;
+}
+
+.barcode-hover-zone:hover + .barcode-glow {
+  opacity: 0.5;
+}
+
+
+
+
+
+.barcode-floating {
+  position: fixed;
+  width: 100px;
+  height: auto;
+  pointer-events: none;
+  z-index: 1000;
+}
+.drop-zone {
+   position: absolute;
+    top: 20%;
+    left: 35%;
+    width: 87px;
+    height: 29px;
+    display: flex
+;
+    justify-content: center;
+    align-items: center;
+    z-index: 10;
+}
+.barcode-demo {
+      position: absolute;
+    top: 239px;
+    left: 346px;
+    width: 483px;
+    transform: translate(-50%, -50%);
+    z-index: 10;
+    opacity: 1;
+}

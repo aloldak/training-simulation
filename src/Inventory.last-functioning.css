@@ -1,0 +1,32 @@
+/* Independent class for baseauditscreen image */
+.base-audit-image {
+  width: 300px !important;
+  height: auto !important;
+  position: static !important;
+  object-fit: contain !important;
+  display: block;
+  margin: 0 auto;
+}
+
+.overlay-hidden {
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.3s;
+}
+
+.overlay-visible {
+  opacity: 1;
+  pointer-events: auto;
+  transition: opacity 0.3s;
+}
+
+.green-hover-zone {
+  position: absolute;
+  top: 350px;
+  left: 92px;
+  width: 51%;
+  height: 78px;
+  background: transparent;
+  z-index: 3;
+  cursor: pointer;
+}
